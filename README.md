@@ -213,3 +213,7 @@ This creates the required tables and inserts the initial data for rooms, facilit
   <strong>🏨 Hotel Elite</strong> · Built with FastAPI and SQLite
 </p>
 
+##Contributers
+
+-Deepthi G Acharya(https://github.com/rdeepthiacharya)
+-Harini B K(https://github.com/Harii02)
